@@ -51,7 +51,7 @@ Requiere `pandas` y `openpyxl`.
 ## Publicación
 
 - Repositorio: <https://github.com/cristiancasashomeoffice-code/analisiscenso>
-- Sitio: _(agregar aquí la URL de Vercel una vez publicado)_
+- Sitio: <https://censo-2022-argentina.vercel.app>
 
 En Vercel alcanza con importar el repositorio: es un sitio estático sin build, con `index.html` en la raíz.
 
