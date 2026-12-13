@@ -17,7 +17,7 @@
 - [x] Agregar tablas ordenables, descarga CSV, toggles y tooltips.
 - [x] Verificar datos y textos contra el Excel.
 - [x] Optimizar para móvil y accesibilidad (contraste, foco, `prefers-reduced-motion`).
-- [x] Publicar en Vercel: <https://censo-2022-argentina.vercel.app>.
+- [x] Publicar en Vercel: <https://analisiscenso-2022.vercel.app>.
 - [ ] Enviar el correo de entrega con los dos links.
 
 ## Trabajos realizados
